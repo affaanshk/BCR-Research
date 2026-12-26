@@ -38,8 +38,7 @@ A deep learning-based framework for automatic pectoral muscle segmentation in me
 - Manual polygon annotation workflow using LabelMe.
 - U-Net architecture with a ResNet-18 encoder.
 - Multi-class segmentation of background, pectoral muscle, and acquisition artifacts.
-- Morphological mask refinement and post-processing.
-- Feathered boundary blending.
+- Morphological refinement of predicted pectoral masks.
 - Segmentation visualization and qualitative comparison.
 
 **Implementation:** Python, PyTorch, Torchvision, OpenCV, NumPy.
@@ -52,9 +51,9 @@ An experimental Adaptive-Fusion Vision Transformer architecture exploring mask-g
 
 **Key components:**
 - ViT-B/16-based transformer architecture.
-- Mask-Attention Gating (MAG) module using segmentation priors.
-- Multi-aggregation feature fusion.
-- Classification loss with segmentation regularization.
+- Optional segmentation-prior patch-token gating module.
+- CLS-token and mean patch-token feature aggregation.
+- Cross-entropy classification training; mask-guided training is not yet integrated into the provided trainer.
 - Patient-wise stratified dataset partitioning.
 - Comparative benchmarking of CNNs, Vision Transformers, and MLP-Mixer architectures.
 - Evaluation using multi-class classification metrics.
@@ -99,7 +98,7 @@ This work was conducted in the context of a Research Internship in Medical Image
 
 **Internship period:** June 2025 – June 2026
 
-The associated research manuscript is documented in the individual technical repositories as under review. Publication and citation details will be updated when available.
+Publication and manuscript status should be verified before adding formal citation or review-status claims.
 
 ## Repository Organization
 
